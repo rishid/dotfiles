@@ -2,7 +2,7 @@
 # Managed codex settings; codex-written per-machine tables ([projects.*] trust
 # entries and [tui.model_availability_nux]) are preserved from the existing file.
 cat <<'EOF'
-model = "gpt-6.1-sol"
+model = "gpt-6.2-sol"
 model_reasoning_effort = "medium"
 personality = "pragmatic"
 
