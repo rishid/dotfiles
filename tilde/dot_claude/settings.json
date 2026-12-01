@@ -132,7 +132,7 @@
       "Bash(git push --force-with-lease:*)"
     ]
   },
-  "model": "sonnet",
+  "model": "opus",
   "statusLine": {
     "type": "command",
     "command": "~/.claude/status-line.sh",
