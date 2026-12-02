@@ -1,7 +1,7 @@
-#!/usr/bin/env python3
-
-'''Start a local HTTP server serving files from the current directory
-'''
+function www-server
+    python3 -c '
+\'\'\'Start a local HTTP server serving files from the current directory
+\'\'\'
 
 import sys
 import signal
@@ -12,11 +12,11 @@ import argparse
 DEFAULT_PORT = 8000
 
 def find_next_open_port(port):
-    '''Try to find the next open port by recursive checks
-    '''
+    \'\'\'Try to find the next open port by recursive checks
+    \'\'\'
     with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
         try:
-            s.bind(('0.0.0.0', port))
+            s.bind((\'0.0.0.0\', port))
         except OSError as e:
             if e.errno == 48:  # Address already in use
                 return find_next_open_port(port + 1)
@@ -24,7 +24,7 @@ def find_next_open_port(port):
     return port
 
 def sigint_handler(sig, frame):
-    print("\nReceived Ctrl+C. Exiting.")
+    print("\\nReceived Ctrl+C. Exiting.")
     sys.exit(1)
 
 class MyHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
@@ -34,15 +34,15 @@ class MyHTTPRequestHandler(http.server.SimpleHTTPRequestHandler):
         super().end_headers()
 
     def send_my_headers(self):
-        '''Set no caching headers
-        '''
-        self.send_header('Cache-Control', 'no-cache, no-store, must-revalidate')
-        self.send_header('Pragma', 'no-cache')
-        self.send_header('Expires', '0')
+        \'\'\'Set no caching headers
+        \'\'\'
+        self.send_header(\'Cache-Control\', \'no-cache, no-store, must-revalidate\')
+        self.send_header(\'Pragma\', \'no-cache\')
+        self.send_header(\'Expires\', \'0\')
 
 def main():
-    parser = argparse.ArgumentParser(description='Start a local HTTP server serving files from the current directory.')
-    parser.add_argument('--port', type=int, help='Port to listen on (default is 8000)')
+    parser = argparse.ArgumentParser(description=\'Start a local HTTP server serving files from the current directory.\')
+    parser.add_argument(\'--port\', type=int, help=\'Port to listen on (default is 8000)\')
     args = parser.parse_args()
 
     signal.signal(signal.SIGINT, sigint_handler)
@@ -59,7 +59,9 @@ def main():
     try:
         httpd.serve_forever()
     except KeyboardInterrupt:
-        print("\nServer stopped.")
+        print("\\nServer stopped.")
 
-if __name__ == '__main__':
+if __name__ == \'__main__\':
     main()
+' $argv
+end
