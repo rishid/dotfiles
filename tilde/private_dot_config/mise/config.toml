@@ -22,7 +22,7 @@ kubectl = "1.37.3"
 "aqua:aws/aws-cli" = "2.43.2"
 "pipx:linode-cli" = "5.70.0"
 "aqua:go-task/task" = "3.55.0"
-terraform = "1.17.2"
+terraform = "1.17.3"
 
 # === CLI Utilities ===
 "aqua:FiloSottile/age" = "1.4.0"                 # File encryption
