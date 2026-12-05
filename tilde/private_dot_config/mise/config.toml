@@ -7,11 +7,11 @@ go = "1.27.4"
 node = "26.14.0"
 python = "3.15.2"
 rust = "stable"                   # Required for Cargo-based tools
-uv = "0.13.12"
+uv = "0.13.13"
 
 # === Development Tools ===
-"aqua:anomalyco/opencode" = "2.4.4"
-"aqua:anthropics/claude-code" = "2.1.336"
+"aqua:anomalyco/opencode" = "2.4.5"
+"aqua:anthropics/claude-code" = "2.1.337"
 "aqua:openai/codex" = "0.174.0"
 direnv = "2.38.2"                # Environment variable management
 github-cli = { version = "2.106.1", postinstall = "gh extension install github/gh-stack --force" }
@@ -19,7 +19,7 @@ github-cli = { version = "2.106.1", postinstall = "gh extension install github/g
 helm = "4.3.2"
 kubectl = "1.37.3"
 "aqua:argoproj/argo-cd" = "3.6.4"
-"aqua:aws/aws-cli" = "2.43.2"
+"aqua:aws/aws-cli" = "2.43.3"
 "pipx:linode-cli" = "5.70.0"
 "aqua:go-task/task" = "3.55.0"
 terraform = "1.17.3"
