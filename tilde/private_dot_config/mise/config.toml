@@ -36,7 +36,7 @@ terraform = "1.17.3"
 "aqua:sharkdp/hyperfine" = "2.0.0"              # Benchmarking tool
 "aqua:sharkdp/numbat" = "1.24.0"                 # Calculator
 "aqua:BurntSushi/ripgrep" = "16.0.0"             # Better grep
-"aqua:starship/starship" = "1.27.0"              # Shell prompt
+"aqua:starship/starship" = "1.28.0"              # Shell prompt
 "aqua:tealdeer-rs/tealdeer" = "1.9.1"            # Fast tldr client
 "aqua:aquasecurity/trivy" = "0.77.0"             # Security scanner
 "aqua:ajeetdsouza/zoxide" = "0.11.0"              # Better cd
@@ -47,7 +47,7 @@ yq = "4.54.3"                    # YAML processor
 
 
 # === Build & CI Tools ===
-"pipx:black" = "26.10.1"          # Python formatter
+"pipx:black" = "26.12.0"          # Python formatter
 "pipx:pre-commit" = "4.7.0"      # Git hook framework
 "pipx:yamllint" = "1.38.0"       # YAML linter
 
